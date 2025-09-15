@@ -1,0 +1,57 @@
+;;; 
+Import: Release 21.0.0.0.0 - Production on Mon Sep 15 16:40:19 2025
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+;;; 
+Connected to: Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Master table "AUTOMOTIVE"."SYS_IMPORT_SCHEMA_01" successfully loaded/unloaded
+Starting "AUTOMOTIVE"."SYS_IMPORT_SCHEMA_01":  automotive/********@XEPDB1 schemas=automotive directory=DATA_PUMP_DIR dumpfile=automotive_backup.dmp logfile=automotive_import.log table_exists_action=append 
+Processing object type SCHEMA_EXPORT/USER
+ORA-31684: Object type USER:"AUTOMOTIVE" already exists
+Processing object type SCHEMA_EXPORT/SYSTEM_GRANT
+Processing object type SCHEMA_EXPORT/ROLE_GRANT
+Processing object type SCHEMA_EXPORT/DEFAULT_ROLE
+Processing object type SCHEMA_EXPORT/TABLESPACE_QUOTA
+Processing object type SCHEMA_EXPORT/PRE_SCHEMA/PROCACT_SCHEMA
+Processing object type SCHEMA_EXPORT/TABLE/TABLE
+Table "AUTOMOTIVE"."INSURANCE" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."WORK_ORDER_SERVICE" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."MECHANIC" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."APPOINTMENT" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."PAYMENT" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."CLIENT" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."WORK_ORDER_SPAREPART" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."SPARE_PART" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."VEHICLE" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."SERVICE" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Table "AUTOMOTIVE"."WORK_ORDER" exists. Data will be appended to existing table but all dependent metadata will be skipped due to table_exists_action of append
+Processing object type SCHEMA_EXPORT/TABLE/TABLE_DATA
+ORA-31693: Table data object "AUTOMOTIVE"."APPOINTMENT" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008237) violated
+ORA-31693: Table data object "AUTOMOTIVE"."CLIENT" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008221) violated
+ORA-31693: Table data object "AUTOMOTIVE"."INSURANCE" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008220) violated
+ORA-31693: Table data object "AUTOMOTIVE"."MECHANIC" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008227) violated
+ORA-31693: Table data object "AUTOMOTIVE"."PAYMENT" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008240) violated
+ORA-31693: Table data object "AUTOMOTIVE"."SERVICE" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008225) violated
+ORA-31693: Table data object "AUTOMOTIVE"."SPARE_PART" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008226) violated
+ORA-31693: Table data object "AUTOMOTIVE"."VEHICLE" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008222) violated
+ORA-31693: Table data object "AUTOMOTIVE"."WORK_ORDER" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.SYS_C008228) violated
+ORA-31693: Table data object "AUTOMOTIVE"."WORK_ORDER_SERVICE" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.PK_WOS) violated
+ORA-31693: Table data object "AUTOMOTIVE"."WORK_ORDER_SPAREPART" failed to load/unload and is being skipped due to error:
+ORA-00001: unique constraint (AUTOMOTIVE.PK_WOSP) violated
+Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/CONSTRAINT
+Processing object type SCHEMA_EXPORT/TABLE/INDEX/STATISTICS/INDEX_STATISTICS
+Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/REF_CONSTRAINT
+Processing object type SCHEMA_EXPORT/TABLE/STATISTICS/TABLE_STATISTICS
+Processing object type SCHEMA_EXPORT/STATISTICS/MARKER
+Job "AUTOMOTIVE"."SYS_IMPORT_SCHEMA_01" completed with 12 error(s) at Mon Sep 15 16:41:24 2025 elapsed 0 00:00:39
